@@ -1,0 +1,14 @@
+segmentation_models_pytorch @ git+https://github.com/jlcsilva/segmentation_models.pytorch@44a5593bfb1c8f2a3f5f23303c02e6f7e2f11170
+pandas
+streamlit
+torch
+torchvision
+snntorch
+scikit-learn
+matplotlib
+numpy
+Pillow
+opencv-python
+seaborn
+tqdm
+psutil
